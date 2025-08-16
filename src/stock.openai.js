@@ -59,15 +59,15 @@ const fetchReport  = async (data) => {
   }
 }
 
-const main = async () => {
+const generateStockReport = async () => {
   // enter stock-code here
   const stockData = await fetchStockData(tickersArr);
   console.log('stock data:::::', stockData);
-  // if (stockData.length > 0) {
-  //   const report = await fetchReport(stockData.join('\n'));
-  //   console.log (report);
-  // }
-  // else console.log(`\nDon't have any data for creating report.`)
+  if (stockData.length > 0) {
+    const report = await fetchReport(stockData.join('\n'));
+    console.log (report);
+  }
+  else console.log(`\nDon't have any data for creating report.`)
 }
 
-main()
+generateStockReport();
