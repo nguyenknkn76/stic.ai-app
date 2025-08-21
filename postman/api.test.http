@@ -1,0 +1,15 @@
+POST https://stic-cloudflare-worker.nguyentdkptit02.workers.dev/
+Content-Type: application/json
+
+{
+  "prompt": "answer my question: what is solar system?"
+}
+
+###
+
+POST https://cf-polygon-worker.nguyentdkptit02.workers.dev/
+Content-Type: application/json
+
+{
+  "tickers": ["META"]
+}

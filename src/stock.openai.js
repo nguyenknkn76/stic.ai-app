@@ -4,7 +4,7 @@ import  OpenAI from 'openai';
 import fetch from 'node-fetch';
 
 
-const tickersArr = ['META'];
+const tickersArr = ['META', 'GOOG', 'TSLA'];
 
 const dates = {
     endDate: new Date().toISOString().split('T')[0],
